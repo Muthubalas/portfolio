@@ -14,14 +14,14 @@ export const stats = [
   { num: '3+', label: 'Years Experience' },
   { num: '300+', label: 'Monthly Invoices' },
   { num: '30%', label: 'Workflow Boost' },
-  { num: '3', label: 'Major Projects' },
+  { num: '5', label: 'Major Projects' },
 ];
 
 export const experiences = [
   {
     company: "Praba's Vcare Health Clinic Pvt Ltd",
     period: 'July 2025 – Present',
-    role: 'Full Stack Developer',
+    role: 'Software Developer',
     bullets: [
       'Built and maintained ERP and CRM web applications featuring dynamic admin dashboards ensuring seamless user workflows and system integrations.',
       'Implemented and managed AWS S3 buckets for storing and serving application assets efficiently.',

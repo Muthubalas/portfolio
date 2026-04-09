@@ -6,7 +6,7 @@ import './Contact.css';
 const contactItems = [
   { icon: '📞', label: 'Phone', value: '+91 90473 73460', href: 'tel:+919047373460' },
   { icon: '✉', label: 'Email', value: 'muthubala894@gmail.com', href: 'mailto:muthubala894@gmail.com' },
-  { icon: 'in', label: 'LinkedIn', value: 'muthubalaselvam-8636a7319', href: 'https://linkedin.com/in/muthubalaselvam-8636a7319' },
+  { icon: 'in', label: 'LinkedIn', value: 'muthubalaselvam-8636a7319', href: 'https://www.linkedin.com/in/muthubala-selvam-8636a7319/' },
   { icon: '📍', label: 'Location', value: 'Chennai, Tamil Nadu, India', href: null },
 ];
 
