@@ -1,0 +1,154 @@
+.skills-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+}
+
+.skills-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-group-label {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.8rem;
+}
+
+.skill-bar {
+  margin-bottom: 1.4rem;
+}
+
+.skill-bar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.skill-bar-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.skill-bar-pct {
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.skill-bar-track {
+  height: 4px;
+  background: var(--line);
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--ink);
+  transition: width 1.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.skill-bar-fill.accent {
+  background: var(--accent);
+}
+
+/* Tools */
+.tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.tool-chip {
+  padding: 0.45rem 1rem;
+  border: 1.5px solid var(--line);
+  font-size: 0.82rem;
+  color: var(--ink);
+  transition: all var(--transition);
+  cursor: default;
+}
+
+.tool-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(232,80,26,0.04);
+}
+
+/* Info cards */
+.info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 3rem;
+}
+
+.info-card {
+  padding: 1.5rem 0;
+  border-top: 1.5px solid var(--line);
+}
+
+.info-card:last-child {
+  border-bottom: 1.5px solid var(--line);
+}
+
+.info-card-label {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.info-card-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.info-card-sub {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.cert-list {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.cert-badge {
+  background: var(--ink);
+  color: #fff;
+  padding: 0.5rem 1.1rem;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.lang-list {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .skills-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
