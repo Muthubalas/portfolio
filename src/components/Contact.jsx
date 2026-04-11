@@ -31,7 +31,8 @@ export default function Contact() {
           <p className="contact-sub">
             Open to new full-time opportunities, freelance projects, or just a great conversation about web development. Reach out anytime — I'd love to connect.
           </p>
-          <a href={`mailto:${profile.email}`} className="btn btn-primary">
+          <a href="https://mail.google.com/mail/?view=cm&to=muthubala894@gmail.com"
+  target="_blank" className="btn btn-primary">
             Send an Email →
           </a>
         </div>

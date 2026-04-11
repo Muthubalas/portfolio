@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
+import { Link } from "react-router-dom";
 
 const links = [
   { href: '#about', label: 'About' },
@@ -32,8 +33,8 @@ export default function Navbar() {
           </li>
         ))}
       </ul>
-
-      <a href="mailto:muthubala894@gmail.com" className="nav-cta btn btn-primary">
+         <a href="https://mail.google.com/mail/?view=cm&to=muthubala894@gmail.com"
+  target="_blank" className="nav-cta btn btn-primary">
         Hire Me
       </a>
 
