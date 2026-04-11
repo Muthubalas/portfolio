@@ -28,8 +28,9 @@ export default function Hero() {
           </div>
 
           <div className="hero-socials">
-            <a href={`mailto:${profile.email}`} className="social-chip">{profile.email}</a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer" className="social-chip">LinkedIn ↗</a>
+            <a href="https://mail.google.com/mail/?view=cm&to=muthubala894@gmail.com"
+  target="_blank" className="social-chip">{profile.email}</a>
+            <a href='https://www.linkedin.com/in/muthubala-selvam-8636a7319/' target="_blank" rel="noreferrer" className="social-chip">LinkedIn ↗</a>
           </div>
         </div>
 
